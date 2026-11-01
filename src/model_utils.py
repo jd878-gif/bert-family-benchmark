@@ -12,9 +12,9 @@ MODELS = {
     "DistilBERT": "distilbert-base-uncased",
     "ALBERT":     "albert-base-v2",
     "ELECTRA":    "google/electra-small-discriminator",
-    "DeBERTa":    "microsoft/deberta-v3-small",
-    "ModernBERT": "answerdotai/ModernBERT-base",
-    "NeoBERT":    "microsoft/deberta-v3-xsmall"
+    "DeBERTa-v3-small":  "microsoft/deberta-v3-small",
+    "ModernBERT":        "answerdotai/ModernBERT-base",
+    "DeBERTa-v3-xsmall": "microsoft/deberta-v3-xsmall"
 }
 
 def load_model_and_tokenizer(model_name, num_labels=2, device=None):
